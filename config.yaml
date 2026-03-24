@@ -1,0 +1,35 @@
+# DemandPulse Analytics — Config File
+
+data:
+  raw:
+    demand: "data/raw/Historical Product Demand.csv"
+  processed:
+    cleaned: "data/processed/demand_cleaned.csv"
+    aggregated: "data/processed/demand_aggregated.csv"
+
+outputs:
+  plots: "plots/"
+  reports: "outputs/reports/"
+
+ml:
+  random_forest:
+    n_estimators: 100
+    max_depth: 8
+    random_state: 42
+    test_size: 0.2
+    sample_size: 50000
+
+  kmeans:
+    n_clusters: 4
+    random_state: 42
+    n_init: 10
+
+dashboard:
+  page_title: "DemandPulse Analytics"
+  page_icon: "📦"
+  layout: "wide"
+
+business:
+  forecast_months: 6
+  safety_stock_weeks: 4
+  high_demand_threshold: 5000

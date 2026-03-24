@@ -1,0 +1,30 @@
+# Large data files
+data/raw/Historical Product Demand.csv
+data/processed/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+venv/
+env/
+
+# Outputs
+plots/*.png
+outputs/reports/*.pdf
